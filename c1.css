@@ -1,0 +1,16 @@
+img{
+    width: 150px;
+}
+button{
+    color:white
+    ;
+    background-color: blue;
+}
+nav h4{
+   display:inline-block;
+   margin-left:40px;
+   font-family: 'Times New Roman', Times, serif;
+}
+div img{
+    width:600px;
+}
